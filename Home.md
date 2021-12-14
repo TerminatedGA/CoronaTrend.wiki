@@ -1,4 +1,4 @@
-![](https://github.com/TerminatedGA/CoronaTrend/raw/master/assets/images/CoronaTrend%20Logo.png)[<img src="assets/images/CoronaTrend Logo.png" width="175" height="175">](https://coronatrend.live)
+[<img src="https://github.com/TerminatedGA/CoronaTrend/raw/master/assets/images/CoronaTrend%20Logo.png" width="175" height="175">](https://coronatrend.live)
 
 # CoronaTrend #
 
